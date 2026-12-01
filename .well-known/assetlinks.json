@@ -34,5 +34,17 @@
         "A4:3D:9F:AA:FE:FD:AC:64:2B:20:44:D5:78:15:0D:F8:D3:A9:86:47:58:AC:D6:E8:0F:90:E4:01:20:1B:EB:CB"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.pinsaver",
+      "sha256_cert_fingerprints": [
+        "61:38:AE:84:AD:61:F4:FD:05:A3:ED:F8:7F:08:15:A6:AE:DD:1B:6A:B0:19:D7:86:F8:52:1F:42:9D:87:9C:F0"
+      ]
+    }
   }
 ]
