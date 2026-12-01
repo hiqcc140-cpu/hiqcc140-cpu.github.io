@@ -58,5 +58,17 @@
         "01:18:C7:F4:74:4C:2A:B9:20:03:8B:7B:6D:0A:2E:7F:40:2F:A9:B6:00:A6:B3:E3:72:EF:70:29:BC:63:21:15"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.fbsaver",
+      "sha256_cert_fingerprints": [
+        "7D:64:DE:43:76:DD:7F:03:D6:AA:9D:AB:2B:5F:87:0B:41:77:34:0B:4E:A6:EC:46:5B:38:CE:0A:2E:9A:DE:2E"
+      ]
+    }
   }
 ]
