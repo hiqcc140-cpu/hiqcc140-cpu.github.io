@@ -22,5 +22,17 @@
         "8C:13:FB:BB:8B:00:FE:7A:7F:85:B7:6C:4E:61:63:11:F8:E1:73:10:63:42:FC:43:72:E8:12:70:AA:81:4F:1C"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.mojsave",
+      "sha256_cert_fingerprints": [
+        "A4:3D:9F:AA:FE:FD:AC:64:2B:20:44:D5:78:15:0D:F8:D3:A9:86:47:58:AC:D6:E8:0F:90:E4:01:20:1B:EB:CB"
+      ]
+    }
   }
 ]
