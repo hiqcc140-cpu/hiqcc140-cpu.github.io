@@ -46,5 +46,17 @@
         "61:38:AE:84:AD:61:F4:FD:05:A3:ED:F8:7F:08:15:A6:AE:DD:1B:6A:B0:19:D7:86:F8:52:1F:42:9D:87:9C:F0"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.instasaver",
+      "sha256_cert_fingerprints": [
+        "01:18:C7:F4:74:4C:2A:B9:20:03:8B:7B:6D:0A:2E:7F:40:2F:A9:B6:00:A6:B3:E3:72:EF:70:29:BC:63:21:15"
+      ]
+    }
   }
 ]
