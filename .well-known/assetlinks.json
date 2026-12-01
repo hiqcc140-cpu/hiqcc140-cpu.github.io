@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.hashim.namaztimes",
-        "sha256_cert_fingerprints": ["28:CE:FA:E2:FE:88:68:CE:9A:28:D8:40:24:53:52:8D:B7:05:8D:2B:1B:44:45:A1:56:04:22:7A:71:6F:F2:BC"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.namaztimes",
+      "sha256_cert_fingerprints": [
+        "28:CE:FA:E2:FE:88:68:CE:9A:28:D8:40:24:53:52:8D:B7:05:8D:2B:1B:44:45:A1:56:04:22:7A:71:6F:F2:BC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.toksave",
+      "sha256_cert_fingerprints": [
+        "8C:13:FB:BB:8B:00:FE:7A:7F:85:B7:6C:4E:61:63:11:F8:E1:73:10:63:42:FC:43:72:E8:12:70:AA:81:4F:1C"
+      ]
+    }
+  }
+]
