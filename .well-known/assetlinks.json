@@ -82,5 +82,17 @@
         "98:84:D0:77:85:50:DB:96:99:F5:87:8A:98:D3:B8:B4:0A:06:34:BA:83:58:BE:52:66:76:D5:D1:D4:6F:15:92"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.drivesaver",
+      "sha256_cert_fingerprints": [
+        "75:02:7C:0E:57:E0:25:CE:43:4B:20:53:94:8F:82:48:78:79:B1:96:24:94:72:8D:5D:45:55:CE:A8:93:DE:D0"
+      ]
+    }
   }
 ]
