@@ -70,5 +70,17 @@
         "7D:64:DE:43:76:DD:7F:03:D6:AA:9D:AB:2B:5F:87:0B:41:77:34:0B:4E:A6:EC:46:5B:38:CE:0A:2E:9A:DE:2E"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.audioextractor",
+      "sha256_cert_fingerprints": [
+        "98:84:D0:77:85:50:DB:96:99:F5:87:8A:98:D3:B8:B4:0A:06:34:BA:83:58:BE:52:66:76:D5:D1:D4:6F:15:92"
+      ]
+    }
   }
 ]
