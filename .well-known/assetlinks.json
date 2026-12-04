@@ -94,5 +94,17 @@
         "DB:D8:B0:27:28:0A:43:0E:89:61:A1:9E:FF:D9:22:CA:4F:1A:D4:F6:D2:97:FF:1A:CC:B1:E4:43:C2:51:1A:89"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.voicechanger",
+      "sha256_cert_fingerprints": [
+        "A1:A4:73:36:BD:BF:84:C2:43:D8:6C:02:A8:A8:F4:2B:6F:4E:FC:AA:FF:00:9D:CB:1C:2A:4D:E6:CA:3F:5A:AD"
+      ]
+    }
   }
 ]
