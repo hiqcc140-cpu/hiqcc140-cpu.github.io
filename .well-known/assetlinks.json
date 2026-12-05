@@ -106,5 +106,17 @@
         "A1:A4:73:36:BD:BF:84:C2:43:D8:6C:02:A8:A8:F4:2B:6F:4E:FC:AA:FF:00:9D:CB:1C:2A:4D:E6:CA:3F:5A:AD"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.imagetopdf",
+      "sha256_cert_fingerprints": [
+        "65:80:B8:48:C1:E0:C8:5F:22:67:A4:22:69:01:5C:32:B4:B8:CA:58:27:AB:B0:8C:4A:B2:FA:7E:89:BA:B0:17"
+      ]
+    }
   }
 ]
