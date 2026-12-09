@@ -118,5 +118,17 @@
         "65:80:B8:48:C1:E0:C8:5F:22:67:A4:22:69:01:5C:32:B4:B8:CA:58:27:AB:B0:8C:4A:B2:FA:7E:89:BA:B0:17"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hashim.smartschool",
+      "sha256_cert_fingerprints": [
+        "9E:15:FA:9B:D7:84:83:34:5B:67:5E:86:49:82:F7:03:48:42:FD:87:86:FE:25:EE:23:8C:A9:EA:FA:D4:FA:6A"
+      ]
+    }
   }
 ]
